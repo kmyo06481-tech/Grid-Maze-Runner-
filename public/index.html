@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Grid Maze Runner - A daily maze puzzle game.">
+  <title>Grid Maze Runner — Daily Puzzle</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <link rel="stylesheet" href="/styles/reset.css">
+  <link rel="stylesheet" href="/styles/variables.css">
+  <link rel="stylesheet" href="/styles/layout.css">
+  <link rel="stylesheet" href="/styles/components.css">
+  <link rel="stylesheet" href="/styles/game.css">
+  <link rel="stylesheet" href="/styles/responsive.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Grid Maze Runner home">
+        <span class="brand-mark">G</span>
+        <span class="brand-copy">
+          <strong>GRID MAZE</strong>
+          <small>DAILY RUNNER</small>
+        </span>
+      </a>
+
+      <nav class="top-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#daily">Daily Challenge</a>
+        <a class="nav-link" href="#practice">Practice</a>
+      </nav>
+
+      <div class="topbar-status">
+  <span class="status-dot"></span>
+  <span>READY TO PLAY</span>
+</div>
+
+<div class="auth-header" id="auth-header">
+  <button class="auth-submit" id="open-login-button" type="button">
+    Login / Register
+  </button>
+</div>
+
+<div class="auth-header" id="user-header" hidden>
+  <span id="logged-in-username"></span>
+  <button class="auth-submit" id="logout-button" type="button">
+    Logout
+  </button>
+</div>
+    </header>
+
+    <main class="main-content">
+      <section class="welcome-section">
+        <div>
+          <p class="eyebrow">YOUR DAILY BRAIN TRAINING</p>
+          <h1>Find your way<span>.</span></h1>
+          <p class="welcome-description">
+            One maze a day. Every move counts.
+          </p>
+        </div>
+
+        <div class="date-card">
+          <span class="date-label">TODAY'S CHALLENGE</span>
+          <strong id="current-date">DAILY PUZZLE</strong>
+        </div>
+      </section>
+
+      <section class="game-layout" id="daily">
+        <div class="game-card">
+          <div class="game-card-header">
+            <div>
+              <span class="section-label">DAILY CHALLENGE</span>
+              <h2>Today's Maze</h2>
+            </div>
+            <span class="difficulty-badge">NORMAL</span>
+          </div>
+
+          <div class="game-frame">
+            <div id="game-container">
+              <div class="game-placeholder">
+                <div class="placeholder-icon">⌘</div>
+                <h3>Your maze awaits</h3>
+                <p>The game board will appear here.</p>
+              </div>
+            </div>
+          </div>
+          <!-- Authentication Modal -->
+<div class="auth-overlay" id="auth-overlay" hidden>
+  <div class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+    <button class="auth-close" id="auth-close" type="button" aria-label="Close">
+      &times;
+    </button>
+
+    <p class="section-label" id="auth-eyebrow">WELCOME BACK</p>
+    <h2 id="auth-title">Login</h2>
+
+    <p class="auth-description" id="auth-description">
+      Login to save your maze progress.
+    </p>
+
+    <form class="auth-form" id="auth-form">
+      <div class="auth-field" id="username-field" hidden>
+        <label for="auth-username">Username</label>
+        <input
+          id="auth-username"
+          name="username"
+          type="text"
+          minlength="3"
+          maxlength="30"
+          autocomplete="username"
+        >
+      </div>
+
+      <div class="auth-field">
+        <label for="auth-email">Email</label>
+        <input
+          id="auth-email"
+          name="email"
+          type="email"
+          autocomplete="email"
+          required
+        >
+      </div>
+
+      <div class="auth-field">
+        <label for="auth-password">Password</label>
+        <input
+          id="auth-password"
+          name="password"
+          type="password"
+          minlength="8"
+          maxlength="72"
+          autocomplete="current-password"
+          required
+        >
+      </div>
+
+      <p class="auth-message" id="auth-message" role="status"></p>
+
+      <button class="auth-submit" id="auth-submit" type="submit">
+        Login
+      </button>
+    </form>
+
+    <p class="auth-switch">
+      <span id="auth-switch-text">Don't have an account?</span>
+      <button id="auth-switch-button" type="button">Register</button>
+    </p>
+  </div>
+</div>
+
+<!-- Victory Result Popup -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div class="result-popup">
+    <div class="result-icon">🏆</div>
+
+    <p class="result-eyebrow">DAILY CHALLENGE COMPLETE</p>
+
+    <h2>Maze Completed!</h2>
+
+    <p class="result-message">
+      Amazing work! You found your way out.
+    </p>
+
+    <div class="result-stats">
+      <div class="result-stat">
+        <span>Total Moves</span>
+        <strong id="result-moves">0</strong>
+      </div>
+
+      <div class="result-stat">
+        <span>Completion Time</span>
+        <strong id="result-time">00:00</strong>
+      </div>
+    </div>
+
+    <button class="play-again-button" id="play-again-button" type="button">
+      Play Again
+      <span>→</span>
+    </button>
+  </div>
+</div>
+
+
+          <div class="game-card-footer">
+            <span>Moves <strong id="move-count">0</strong></span>
+            <span>Time <strong id="timer">00:00</strong></span>
+            <span>Best <strong id="best-score">—</strong></span>
+          </div>
+        </div>
+
+        <aside class="sidebar">
+          <section class="info-card" id="practice">
+            <span class="section-label">GAME MODE</span>
+            <h2>Choose your run</h2>
+
+            <button class="mode-option selected" type="button">
+              <span class="mode-icon">◈</span>
+              <span class="mode-copy">
+                <strong>Daily Challenge</strong>
+                <small>One shared maze for everyone</small>
+              </span>
+              <span class="mode-arrow">→</span>
+            </button>
+
+            <button class="mode-option" type="button">
+              <span class="mode-icon">⌁</span>
+              <span class="mode-copy">
+                <strong>Practice Mode</strong>
+                <small>Train with a new maze</small>
+              </span>
+              <span class="mode-arrow">→</span>
+            </button>
+          </section>
+
+          <section class="info-card stats-card">
+            <span class="section-label">YOUR PROGRESS</span>
+            <h2>Keep moving</h2>
+            <div class="stat-row">
+              
+<span>Games completed</span>
+<strong id="games-completed-value">0</strong>
+</div>
+<div class="stat-row">
+  <span>Current streak</span>
+  <strong id="current-streak-value">0 days</strong>
+</div>
+<div class="stat-row">
+  <span>Best moves</span>
+  <strong id="best-moves-value">—</strong>
+</div>
+<div class="stat-row">
+  <span>Best time</span>
+  <strong id="best-time-value">—</strong>
+</div>
+</section>
+<section class="info-card history-card">
+  <span class="section-label">RECENT GAMES</span>
+  <h2>Game History</h2>
+
+  <div id="game-history-list">
+    <p>Loading game history...</p>
+  </div>
+</section>
+</aside>
+</section>
+
+<footer class="app-footer">
+  <span>GRID MAZE RUNNER</span>
+  <span>THINK · PLAN · ESCAPE</span>
+</footer>
+</main>
+</div>
+
+  
+<script src="/vendor/phaser.min.js"></script>
+<script src="/js/game/maze-scene.js"></script>
+<script src="/js/game/game-config.js"></script>
+<script src="/js/ui/navigation.js"></script>
+<script src="/js/ui/auth.js"></script>
+<script src="/js/app.js"></script>
+
+</body>
+</html>

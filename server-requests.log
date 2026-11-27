@@ -1,0 +1,949 @@
+INCOMING REQUEST: GET /api/debug/routes
+INCOMING REQUEST: POST /api/game-results
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/auth/register
+INCOMING REQUEST: POST /api/auth/register
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/auth/register
+INCOMING REQUEST: POST /api/auth/register
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /styles/responsive.css
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/app.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /favicon.svg
+INCOMING REQUEST: POST /api/auth/register
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/auth/logout
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: POST /api/game-results
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /api/debug/routes
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /api/debug/routes
+INCOMING REQUEST: GET /api/debug/routes?utm_source=chatgpt.com
+INCOMING REQUEST: GET /favicon.ico
+INCOMING REQUEST: GET /api/debug/routes
+INCOMING REQUEST: GET /api/debug/routes
+INCOMING REQUEST: GET /api/debug/routes
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: POST /api/auth/login
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /api/debug/routes
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/debug/routes
+INCOMING REQUEST: GET /api/debug/routes?utm_source=chatgpt.com
+INCOMING REQUEST: GET /api/game-results/statistics?utm_source=chatgpt.com
+INCOMING REQUEST: GET /
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /favicon.svg
+INCOMING REQUEST: GET /api/game-results/statistics?utm_source=chatgpt.com
+INCOMING REQUEST: GET /favicon.ico
+INCOMING REQUEST: GET /api/game-results/statistics?test=2&utm_source=chatgpt.com
+INCOMING REQUEST: GET /api/game-results/statistics?utm_source=chatgpt.com
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /favicon.svg
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /favicon.svg
+INCOMING REQUEST: POST /api/game-results
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /api/game-results/history?utm_source=chatgpt.com
+INCOMING REQUEST: GET /favicon.ico
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+INCOMING REQUEST: POST /api/game-results
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+INCOMING REQUEST: POST /api/game-results
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+INCOMING REQUEST: POST /api/game-results
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+INCOMING REQUEST: POST /api/game-results
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+INCOMING REQUEST: POST /api/game-results
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: POST /api/game-results
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/responsive.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+INCOMING REQUEST: POST /api/game-results
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: POST /api/game-results
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /api/health
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+INCOMING REQUEST: POST /api/game-results
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+INCOMING REQUEST: POST /api/game-results
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+INCOMING REQUEST: POST /api/game-results
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /api/debug/routes
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+INCOMING REQUEST: POST /api/game-results
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /api/health
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+RESPONSE: GET /?utm_source=chatgpt.com - 200
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+RESPONSE: GET /styles/reset.css - 200
+RESPONSE: GET /styles/variables.css - 200
+RESPONSE: GET /styles/layout.css - 200
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+RESPONSE: GET /styles/components.css - 200
+RESPONSE: GET /styles/game.css - 200
+RESPONSE: GET /styles/responsive.css - 200
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+RESPONSE: GET /js/game/maze-scene.js - 200
+RESPONSE: GET /js/game/game-config.js - 200
+RESPONSE: GET /js/ui/navigation.js - 200
+RESPONSE: GET /js/ui/auth.js - 200
+RESPONSE: GET /js/app.js - 200
+RESPONSE: GET /vendor/phaser.min.js - 200
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/auth/me - 200
+RESPONSE: GET /api/game-results/statistics - 200
+INCOMING REQUEST: GET /favicon.svg
+RESPONSE: GET /api/game-results/history - 200
+RESPONSE: GET /favicon.svg - 200
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 201
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/game-results/history - 200
+RESPONSE: GET /api/game-results/statistics - 200
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+RESPONSE: GET /?utm_source=chatgpt.com - 200
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+RESPONSE: GET /styles/reset.css - 200
+RESPONSE: GET /styles/variables.css - 200
+RESPONSE: GET /styles/layout.css - 200
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+RESPONSE: GET /styles/components.css - 200
+INCOMING REQUEST: GET /js/game/game-config.js
+RESPONSE: GET /styles/game.css - 200
+RESPONSE: GET /styles/responsive.css - 200
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+RESPONSE: GET /js/game/maze-scene.js - 200
+RESPONSE: GET /js/game/game-config.js - 200
+RESPONSE: GET /js/ui/navigation.js - 200
+RESPONSE: GET /js/ui/auth.js - 200
+RESPONSE: GET /js/app.js - 200
+RESPONSE: GET /vendor/phaser.min.js - 200
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+RESPONSE: GET /favicon.svg - 200
+RESPONSE: GET /api/game-results/history - 200
+RESPONSE: GET /api/auth/me - 200
+RESPONSE: GET /api/game-results/statistics - 200
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 409
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 409
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+RESPONSE: GET /?utm_source=chatgpt.com - 200
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+RESPONSE: GET /styles/reset.css - 200
+RESPONSE: GET /styles/variables.css - 200
+RESPONSE: GET /styles/layout.css - 200
+RESPONSE: GET /styles/components.css - 200
+RESPONSE: GET /styles/game.css - 200
+RESPONSE: GET /styles/responsive.css - 200
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+RESPONSE: GET /js/game/maze-scene.js - 200
+RESPONSE: GET /js/game/game-config.js - 200
+RESPONSE: GET /js/ui/navigation.js - 200
+RESPONSE: GET /js/ui/auth.js - 200
+RESPONSE: GET /js/app.js - 200
+RESPONSE: GET /vendor/phaser.min.js - 200
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+RESPONSE: GET /favicon.svg - 200
+RESPONSE: GET /api/auth/me - 200
+RESPONSE: GET /api/game-results/history - 200
+RESPONSE: GET /api/game-results/statistics - 200
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 201
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /api/game-results/history - 200
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 201
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /api/game-results/history - 200
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+RESPONSE: GET /?utm_source=chatgpt.com - 200
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+RESPONSE: GET /styles/reset.css - 200
+RESPONSE: GET /styles/variables.css - 200
+RESPONSE: GET /styles/layout.css - 200
+INCOMING REQUEST: GET /vendor/phaser.min.js
+RESPONSE: GET /styles/components.css - 200
+INCOMING REQUEST: GET /js/game/maze-scene.js
+RESPONSE: GET /styles/game.css - 200
+RESPONSE: GET /styles/responsive.css - 200
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+RESPONSE: GET /js/game/game-config.js - 200
+RESPONSE: GET /js/game/maze-scene.js - 200
+RESPONSE: GET /js/ui/navigation.js - 200
+RESPONSE: GET /js/ui/auth.js - 200
+RESPONSE: GET /js/app.js - 200
+RESPONSE: GET /vendor/phaser.min.js - 200
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+RESPONSE: GET /favicon.svg - 200
+RESPONSE: GET /api/auth/me - 200
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /api/game-results/history - 200
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 409
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 409
+INCOMING REQUEST: GET /api/game-results/statistics
+RESPONSE: GET /api/game-results/statistics - 401
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+RESPONSE: GET /?utm_source=chatgpt.com - 200
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/responsive.css
+INCOMING REQUEST: GET /styles/game.css
+RESPONSE: GET /styles/reset.css - 200
+RESPONSE: GET /styles/layout.css - 200
+RESPONSE: GET /styles/components.css - 200
+RESPONSE: GET /styles/variables.css - 200
+RESPONSE: GET /styles/responsive.css - 200
+RESPONSE: GET /styles/game.css - 200
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+RESPONSE: GET /js/game/maze-scene.js - 200
+RESPONSE: GET /js/game/game-config.js - 200
+RESPONSE: GET /js/ui/navigation.js - 200
+RESPONSE: GET /js/ui/auth.js - 200
+RESPONSE: GET /js/app.js - 200
+RESPONSE: GET /vendor/phaser.min.js - 200
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+RESPONSE: GET /favicon.svg - 200
+RESPONSE: GET /api/game-results/history - 200
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /api/auth/me - 200
+INCOMING REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json
+RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json - 404
+INCOMING REQUEST: GET /styles/reset.css
+RESPONSE: GET /styles/reset.css - 304
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+RESPONSE: GET /styles/variables.css - 304
+RESPONSE: GET /styles/layout.css - 304
+RESPONSE: GET /styles/components.css - 304
+RESPONSE: GET /styles/game.css - 304
+RESPONSE: GET /styles/responsive.css - 304
+INCOMING REQUEST: GET /api/game-results/statistics
+RESPONSE: GET /api/game-results/statistics - 304
+INCOMING REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json
+RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json - 404
+INCOMING REQUEST: GET /api/game-results/statistics
+RESPONSE: GET /api/game-results/statistics - 304
+INCOMING REQUEST: GET /api/game-results/statistics
+RESPONSE: GET /api/game-results/statistics - 304
+INCOMING REQUEST: GET /api/game-results/statistics
+RESPONSE: GET /api/game-results/statistics - 304
+INCOMING REQUEST: GET /api/game-results/statistics?check=1795756538181
+RESPONSE: GET /api/game-results/statistics?check=1795756538181 - 200
+INCOMING REQUEST: GET /api/game-results/statistics
+RESPONSE: GET /api/game-results/statistics - 304
+INCOMING REQUEST: GET /api/game-results/statistics
+RESPONSE: GET /api/game-results/statistics - 304
+INCOMING REQUEST: GET /api/game-results/statistics?check=1795757281996
+RESPONSE: GET /api/game-results/statistics?check=1795757281996 - 200
+INCOMING REQUEST: GET /api/debug/routes
+RESPONSE: GET /api/debug/routes - 200
+INCOMING REQUEST: GET /api/game-results/statistics?check=1795757973715
+RESPONSE: GET /api/game-results/statistics?check=1795757973715 - 401
+INCOMING REQUEST: GET /api/game-results/statistics?check=1795758036032
+RESPONSE: GET /api/game-results/statistics?check=1795758036032 - 200
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 409
+INCOMING REQUEST: GET /.well-known/appspecific/com.chrome.devtools.json
+RESPONSE: GET /.well-known/appspecific/com.chrome.devtools.json - 404
+INCOMING REQUEST: GET /api/game-results/statistics?check=1795760085583
+RESPONSE: GET /api/game-results/statistics?check=1795760085583 - 200
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+RESPONSE: GET /?utm_source=chatgpt.com - 304
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+RESPONSE: GET /styles/reset.css - 304
+RESPONSE: GET /styles/variables.css - 304
+RESPONSE: GET /styles/layout.css - 304
+RESPONSE: GET /styles/components.css - 304
+RESPONSE: GET /styles/game.css - 304
+RESPONSE: GET /styles/responsive.css - 304
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+RESPONSE: GET /vendor/phaser.min.js - 304
+RESPONSE: GET /js/game/maze-scene.js - 304
+RESPONSE: GET /js/game/game-config.js - 304
+RESPONSE: GET /js/ui/navigation.js - 304
+RESPONSE: GET /js/ui/auth.js - 304
+RESPONSE: GET /js/app.js - 304
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+RESPONSE: GET /favicon.svg - 304
+RESPONSE: GET /api/game-results/history - 304
+RESPONSE: GET /api/auth/me - 304
+RESPONSE: GET /api/game-results/statistics - 200
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+RESPONSE: GET /?utm_source=chatgpt.com - 200
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+RESPONSE: GET /styles/reset.css - 200
+RESPONSE: GET /styles/variables.css - 200
+INCOMING REQUEST: GET /vendor/phaser.min.js
+RESPONSE: GET /styles/game.css - 200
+RESPONSE: GET /styles/responsive.css - 200
+RESPONSE: GET /styles/layout.css - 200
+RESPONSE: GET /styles/components.css - 200
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+RESPONSE: GET /js/game/maze-scene.js - 200
+RESPONSE: GET /js/game/game-config.js - 200
+RESPONSE: GET /js/ui/auth.js - 200
+RESPONSE: GET /js/ui/navigation.js - 200
+RESPONSE: GET /js/app.js - 200
+RESPONSE: GET /vendor/phaser.min.js - 200
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/auth/me - 200
+RESPONSE: GET /api/game-results/history - 200
+RESPONSE: GET /api/game-results/statistics - 200
+INCOMING REQUEST: GET /favicon.svg
+RESPONSE: GET /favicon.svg - 200
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 409
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+RESPONSE: GET /?utm_source=chatgpt.com - 200
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+RESPONSE: GET /styles/reset.css - 200
+RESPONSE: GET /styles/layout.css - 200
+RESPONSE: GET /styles/variables.css - 200
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+RESPONSE: GET /styles/responsive.css - 200
+RESPONSE: GET /styles/game.css - 200
+RESPONSE: GET /styles/components.css - 200
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+RESPONSE: GET /js/game/maze-scene.js - 200
+RESPONSE: GET /js/game/game-config.js - 200
+RESPONSE: GET /js/ui/navigation.js - 200
+RESPONSE: GET /js/ui/auth.js - 200
+RESPONSE: GET /js/app.js - 200
+RESPONSE: GET /vendor/phaser.min.js - 200
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/auth/me - 200
+RESPONSE: GET /api/game-results/history - 200
+INCOMING REQUEST: GET /favicon.svg
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /favicon.svg - 200
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 409
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 409
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 201
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /api/game-results/history - 200
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 201
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /api/game-results/history - 200
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 201
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /api/game-results/history - 200
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 201
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /api/game-results/history - 200
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+RESPONSE: GET /?utm_source=chatgpt.com - 200
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+RESPONSE: GET /styles/reset.css - 200
+RESPONSE: GET /styles/variables.css - 200
+INCOMING REQUEST: GET /vendor/phaser.min.js
+RESPONSE: GET /styles/layout.css - 200
+RESPONSE: GET /styles/components.css - 200
+RESPONSE: GET /styles/responsive.css - 200
+RESPONSE: GET /styles/game.css - 200
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+RESPONSE: GET /js/game/maze-scene.js - 200
+RESPONSE: GET /js/ui/navigation.js - 200
+RESPONSE: GET /js/ui/auth.js - 200
+RESPONSE: GET /js/app.js - 200
+RESPONSE: GET /js/game/game-config.js - 200
+RESPONSE: GET /vendor/phaser.min.js - 200
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/auth/me - 200
+RESPONSE: GET /api/game-results/history - 200
+RESPONSE: GET /api/game-results/statistics - 200
+INCOMING REQUEST: GET /favicon.svg
+RESPONSE: GET /favicon.svg - 200
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 409
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 201
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /api/game-results/history - 200
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+RESPONSE: GET /?utm_source=chatgpt.com - 200
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+RESPONSE: GET /styles/variables.css - 200
+RESPONSE: GET /styles/reset.css - 200
+RESPONSE: GET /styles/layout.css - 200
+INCOMING REQUEST: GET /vendor/phaser.min.js
+RESPONSE: GET /styles/components.css - 200
+RESPONSE: GET /styles/game.css - 200
+RESPONSE: GET /styles/responsive.css - 200
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+RESPONSE: GET /js/game/maze-scene.js - 200
+RESPONSE: GET /js/ui/navigation.js - 200
+RESPONSE: GET /js/game/game-config.js - 200
+RESPONSE: GET /js/ui/auth.js - 200
+RESPONSE: GET /js/app.js - 200
+RESPONSE: GET /vendor/phaser.min.js - 200
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /api/game-results/history - 200
+RESPONSE: GET /api/auth/me - 200
+INCOMING REQUEST: GET /favicon.svg
+RESPONSE: GET /favicon.svg - 200
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 201
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /api/game-results/statistics
+RESPONSE: GET /api/game-results/history - 200
+RESPONSE: GET /api/game-results/statistics - 200
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+RESPONSE: GET /?utm_source=chatgpt.com - 200
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+RESPONSE: GET /styles/reset.css - 200
+RESPONSE: GET /styles/variables.css - 200
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+RESPONSE: GET /styles/game.css - 200
+RESPONSE: GET /styles/components.css - 200
+RESPONSE: GET /styles/layout.css - 200
+RESPONSE: GET /styles/responsive.css - 200
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+RESPONSE: GET /js/game/maze-scene.js - 200
+RESPONSE: GET /js/game/game-config.js - 200
+RESPONSE: GET /js/ui/navigation.js - 200
+RESPONSE: GET /js/ui/auth.js - 200
+RESPONSE: GET /js/app.js - 200
+RESPONSE: GET /vendor/phaser.min.js - 200
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+RESPONSE: GET /favicon.svg - 200
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /api/auth/me - 200
+RESPONSE: GET /api/game-results/history - 200
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+RESPONSE: GET /?utm_source=chatgpt.com - 200
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+RESPONSE: GET /styles/variables.css - 200
+RESPONSE: GET /styles/reset.css - 200
+RESPONSE: GET /styles/layout.css - 200
+RESPONSE: GET /styles/components.css - 200
+INCOMING REQUEST: GET /vendor/phaser.min.js
+RESPONSE: GET /styles/game.css - 200
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+RESPONSE: GET /styles/responsive.css - 200
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+RESPONSE: GET /js/game/game-config.js - 200
+RESPONSE: GET /js/game/maze-scene.js - 200
+RESPONSE: GET /js/ui/navigation.js - 200
+RESPONSE: GET /js/ui/auth.js - 200
+RESPONSE: GET /js/app.js - 200
+RESPONSE: GET /vendor/phaser.min.js - 200
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+INCOMING REQUEST: GET /favicon.svg
+RESPONSE: GET /favicon.svg - 200
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /api/auth/me - 200
+RESPONSE: GET /api/game-results/history - 200
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 409
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 201
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /api/game-results/history - 200
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 201
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /api/game-results/history - 200
+INCOMING REQUEST: POST /api/game-results
+RESPONSE: POST /api/game-results - 201
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /api/game-results/history - 200
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+RESPONSE: GET /?utm_source=chatgpt.com - 200
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+RESPONSE: GET /styles/reset.css - 200
+RESPONSE: GET /styles/variables.css - 200
+RESPONSE: GET /styles/layout.css - 200
+RESPONSE: GET /styles/components.css - 200
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+RESPONSE: GET /styles/game.css - 200
+RESPONSE: GET /styles/responsive.css - 200
+RESPONSE: GET /js/game/maze-scene.js - 200
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+RESPONSE: GET /js/game/game-config.js - 200
+RESPONSE: GET /js/ui/navigation.js - 200
+RESPONSE: GET /js/ui/auth.js - 200
+RESPONSE: GET /js/app.js - 200
+RESPONSE: GET /vendor/phaser.min.js - 200
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/auth/me - 200
+RESPONSE: GET /api/game-results/history - 200
+RESPONSE: GET /api/game-results/statistics - 200
+INCOMING REQUEST: GET /favicon.svg
+RESPONSE: GET /favicon.svg - 200
+INCOMING REQUEST: GET /?utm_source=chatgpt.com
+RESPONSE: GET /?utm_source=chatgpt.com - 200
+INCOMING REQUEST: GET /styles/reset.css
+INCOMING REQUEST: GET /styles/variables.css
+INCOMING REQUEST: GET /styles/layout.css
+INCOMING REQUEST: GET /styles/components.css
+INCOMING REQUEST: GET /styles/game.css
+INCOMING REQUEST: GET /styles/responsive.css
+RESPONSE: GET /styles/reset.css - 200
+RESPONSE: GET /styles/variables.css - 200
+INCOMING REQUEST: GET /vendor/phaser.min.js
+INCOMING REQUEST: GET /js/game/maze-scene.js
+RESPONSE: GET /styles/layout.css - 200
+RESPONSE: GET /styles/game.css - 200
+RESPONSE: GET /styles/responsive.css - 200
+RESPONSE: GET /styles/components.css - 200
+INCOMING REQUEST: GET /js/game/game-config.js
+INCOMING REQUEST: GET /js/ui/navigation.js
+INCOMING REQUEST: GET /js/ui/auth.js
+INCOMING REQUEST: GET /js/app.js
+RESPONSE: GET /js/game/maze-scene.js - 200
+RESPONSE: GET /js/game/game-config.js - 200
+RESPONSE: GET /js/ui/navigation.js - 200
+RESPONSE: GET /js/ui/auth.js - 200
+RESPONSE: GET /js/app.js - 200
+RESPONSE: GET /vendor/phaser.min.js - 200
+INCOMING REQUEST: GET /api/auth/me
+INCOMING REQUEST: GET /api/game-results/statistics
+INCOMING REQUEST: GET /api/game-results/history
+RESPONSE: GET /api/auth/me - 200
+RESPONSE: GET /api/game-results/statistics - 200
+RESPONSE: GET /api/game-results/history - 200
+INCOMING REQUEST: GET /favicon.svg
+RESPONSE: GET /favicon.svg - 200
