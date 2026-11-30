@@ -124,9 +124,12 @@ async function startServer() {
       console.log('=================================');
     });
   } catch (error) {
-    console.error('Failed to connect to database:', error.message);
-    process.exit(1);
-  }
+  console.error('Failed to connect to database:');
+  console.error('Error code:', error.code);
+  console.error('Error message:', error.message);
+  console.error('Error stack:', error.stack);
+  process.exit(1);
+}
 }
 
 startServer();
