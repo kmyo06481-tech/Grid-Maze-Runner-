@@ -17,6 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const navLinks = document.querySelectorAll('.nav-link');
   // Current Game Mode
 window.currentGameMode = 'daily';
+window.dailyChallengeCompleted = false;
 
   // Synchronize Game Mode and Navigation
   function syncSelection(selectedMode) {
@@ -50,6 +51,18 @@ syncSelection(selectedMode);
 console.log(`Selected game mode: ${selectedMode}`);
     });
   });
+    // Prevent access to completed Daily Challenge from Header
+navLinks.forEach((link) => {
+  link.addEventListener('click', (event) => {
+    const isDailyLink = link.getAttribute('href') === '#daily';
+
+    if (isDailyLink && window.dailyChallengeCompleted) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      return false;
+    }
+  });
+});
 
   // Load Dashboard Statistics
   window.loadGameStatistics = async function () {
@@ -69,6 +82,7 @@ console.log(`Selected game mode: ${selectedMode}`);
       }
 
       const stats = data.statistics;
+      window.dailyChallengeCompleted = stats.daily_completed_today === true;
       const dailyButton = document.querySelectorAll('.mode-option')[0];
 
 if (dailyButton) {

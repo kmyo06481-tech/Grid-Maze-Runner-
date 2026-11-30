@@ -16,22 +16,35 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
+      const selectedMode = targetId === '#daily'
+        ? 'daily'
+        : 'practice';
+
+      // Block completed Daily Challenge
+      if (
+        selectedMode === 'daily' &&
+        window.dailyChallengeCompleted === true
+      ) {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        return;
+      }
+
       event.preventDefault();
 
-      // Scroll to target section
       target.scrollIntoView({
         behavior: 'smooth',
         block: 'start'
       });
 
-      // Synchronize navigation and game mode
-      const selectedMode = targetId === '#daily'
-        ? 'daily'
-        : 'practice';
+      // Update current game mode
+      window.currentGameMode = selectedMode;
 
       if (typeof window.syncGameMode === 'function') {
         window.syncGameMode(selectedMode);
       }
+
+      console.log('Current game mode:', window.currentGameMode);
     });
   });
 });
